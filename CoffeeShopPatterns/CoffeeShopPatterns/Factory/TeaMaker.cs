@@ -1,0 +1,14 @@
+using System;
+using CoffeeShopPatterns.Interfaces;
+using CoffeeShopPatterns.Models;
+
+namespace CoffeeShopPatterns.Factory
+{
+    public class TeaMaker : BeverageMaker
+    {
+        protected override IBeverage Brew()
+        {
+            return new Tea();
+        }
+    }
+}
